@@ -8,11 +8,11 @@
 <meta property="og:description" content="Every coach, every fit. Pick yourself, pick your colors, save your stickers.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://brandenshaye.github.io/Pocket-league-beta/stickers/">
-<meta property="og:image" content="https://brandenshaye.github.io/Pocket-league-beta/stickers/card.png">
+<meta property="og:image" content="https://brandenshaye.github.io/Pocket-league-beta/stickers/card2.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://brandenshaye.github.io/Pocket-league-beta/stickers/card.png">
+<meta name="twitter:image" content="https://brandenshaye.github.io/Pocket-league-beta/stickers/card2.png">
 <link rel="apple-touch-icon" href="../icon-180.png">
 <style>
 @font-face{font-family:Archivo;src:url(../fonts/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
@@ -100,7 +100,7 @@ const NAMES={m01:'Chandler',m02:'Phill',m03:'Ahmed',m04:'Bryce',m05:'Iain',m06:'
 const FITS=[['s1','Whistle'],['s2','Sideline'],['s3','Hoodie'],['s4','Tracksuit'],['s5','Trainer'],['s6','Vintage'],['tunnel','Tunnel Vision'],['mainevent','Main Event'],['shogun','Sideline Shogun'],['neotokyo','Biker'],['franchise','The Franchise'],['grandline','Captain'],['prophet','Desert Prophet'],['mech','Mech'],['leather','Leather Night'],['mascot','Mascot'],['starknight','Star Knight'],['ladies','Ladies Night'],['birthday','Birthday Suit'],['astronaut','Astronaut'],['wildwest','Wild West'],['stagestar','Stage Star'],['fore','Fore!'],['medieval','Medieval Times']];
 const NEW=new Set(['leather','mascot','starknight','ladies','birthday','astronaut','wildwest','stagestar','fore','medieval']);
 const SW=['#B3122A','#E8552B','#F2C230','#2E9E4F','#12806E','#2FB7C4','#2450C8','#5B2DA8','#D94F9E','#7A4A26','#1b1b1f','#f2f2f2'];
-const $=id=>document.getElementById(id); let who='m06', p='#B3122A', s='#F2C230'; const prep={}, blobs={}; let gen=0;
+const $=id=>document.getElementById(id); let who=Object.keys(NAMES)[Math.floor(Math.random()*14)], p='#B3122A', s='#F2C230'; const prep={}, blobs={}; let gen=0;
 try{ const q=JSON.parse(localStorage.getItem('plstk')||'{}'); if(NAMES[q.who]) who=q.who; if(/^#[0-9a-f]{6}$/i.test(q.p||'')) p=q.p; if(/^#[0-9a-f]{6}$/i.test(q.s||'')) s=q.s; }catch(e){}
 const h=new URLSearchParams(location.search).get('who'); if(h){ const k=Object.keys(NAMES).find(k=>NAMES[k].toLowerCase()===h.toLowerCase()); if(k) who=k; }
 function toast(t){ const e=$('toast'); e.textContent=t; e.classList.add('on'); clearTimeout(toast.t); toast.t=setTimeout(()=>e.classList.remove('on'),2200); }
