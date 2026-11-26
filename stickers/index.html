@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0d1418">
+<title>Pocket League Sticker Pack</title>
+<meta property="og:title" content="Pocket League Sticker Pack">
+<meta property="og:description" content="Every coach, every fit. Pick yourself, pick your colors, save your stickers.">
+<link rel="apple-touch-icon" href="../icon-180.png">
+<style>
+@font-face{font-family:Archivo;src:url(../fonts/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+:root{--bg:#0d1418;--card:#17242a;--ink:#EEF4F6;--mut:#9FB3BB;--line:#2C424C;--gold:#ffd23f;--teal:#2FB7C4;--f:Archivo,system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{background:var(--bg);color-scheme:dark}
+body{margin:0;background:radial-gradient(120% 60% at 50% 0,#2a1848 0,#111a2c 42%,var(--bg) 100%) no-repeat,var(--bg);color:var(--ink);font:15px/1.45 var(--f);min-height:100vh}
+.wrap{max-width:760px;margin:0 auto;padding:calc(env(safe-area-inset-top,0px) + 22px) max(16px,env(safe-area-inset-right,0px)) calc(env(safe-area-inset-bottom,0px) + 60px) max(16px,env(safe-area-inset-left,0px))}
+header{text-align:center}
+header small{font:800 12px/1 var(--f);letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
+h1{font:900 clamp(44px,13vw,70px)/.88 var(--f);font-stretch:62%;font-style:italic;text-transform:uppercase;margin:8px 0 8px;text-wrap:balance}
+header p{margin:0 auto;max-width:30em;color:var(--mut)}
+h2{font:900 22px/1 var(--f);font-stretch:68%;font-style:italic;text-transform:uppercase;letter-spacing:.02em;margin:26px 0 10px;display:flex;align-items:baseline;gap:8px}
+h2 b{flex:none;width:26px;height:26px;border-radius:50%;background:var(--gold);color:#241c00;display:grid;place-items:center;font:900 15px/1 var(--f);font-style:normal;transform:translateY(-2px)}
+.who{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.who button{padding:4px 0 6px;border-radius:10px;border:2px solid var(--line);background:var(--card);color:var(--mut);font:800 10px/1 var(--f);font-stretch:68%;text-transform:uppercase;letter-spacing:.01em;display:grid;justify-items:center;gap:2px;cursor:pointer;min-width:0;overflow:hidden}
+.who button span{width:100%;aspect-ratio:1;overflow:hidden;position:relative;display:block}
+.who button img{position:absolute;width:260%;left:-80%;top:-4%;image-rendering:pixelated}
+.who button.on{border-color:var(--gold);color:var(--ink);background:#3a3413}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.col{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:10px;display:grid;gap:8px;min-width:0}
+.col label{font:800 11px/1 var(--f);letter-spacing:.12em;text-transform:uppercase;color:var(--mut);display:flex;justify-content:space-between;align-items:center}
+.col input{width:44px;height:30px;padding:0;border:2px solid var(--line);border-radius:6px;background:none}
+.sw{display:grid;grid-template-columns:repeat(6,1fr);gap:5px}
+.sw button{aspect-ratio:1;border-radius:6px;border:2px solid rgba(255,255,255,.18);cursor:pointer;padding:0}
+.sw button.on{border-color:#fff;box-shadow:0 0 0 2px var(--gold)}
+.bar{position:sticky;top:0;z-index:5;margin:18px -16px 0;padding:10px 16px;background:rgba(13,20,24,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:flex;gap:8px;align-items:center;border-bottom:1px solid var(--line)}
+.bar span{color:var(--mut);font-size:13px;flex:1;min-width:0}
+.go{flex:none;height:44px;padding:0 18px;border-radius:10px;border:0;background:var(--gold);color:#241c00;font:900 16px/1 var(--f);font-stretch:68%;text-transform:uppercase;letter-spacing:.04em;box-shadow:0 4px 0 #a8820c;cursor:pointer}
+.go:active{transform:translateY(2px);box-shadow:0 2px 0 #a8820c}
+.go[disabled]{opacity:.5}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:14px}
+.st{background:repeating-conic-gradient(#1b2a31 0 25%,#16232a 0 50%) 0 0/20px 20px;border:2px solid var(--line);border-radius:12px;padding:8px 8px 0;display:grid;gap:4px;min-width:0;cursor:pointer;position:relative}
+.st img{width:100%;aspect-ratio:1;object-fit:contain;image-rendering:pixelated;display:block;-webkit-touch-callout:default;user-select:auto}
+.st b{font:800 13px/1 var(--f);font-stretch:72%;text-transform:uppercase;letter-spacing:.03em;text-align:center;padding:6px 0 8px;color:var(--ink)}
+.st i{position:absolute;right:6px;top:6px;font:800 9px/1 var(--f);font-style:normal;letter-spacing:.1em;text-transform:uppercase;padding:3px 5px;border-radius:4px;background:rgba(8,12,15,.7);color:var(--gold)}
+.how{margin-top:26px;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:14px 16px}
+.how h3{font:900 18px/1 var(--f);font-stretch:68%;font-style:italic;text-transform:uppercase;margin:0 0 8px}
+.how ol{margin:0;padding-left:20px;color:var(--mut)}.how li{margin:4px 0}.how li b{color:var(--ink)}
+#toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 18px);transform:translateX(-50%);background:#fff;color:#111;font:700 14px/1.2 var(--f);padding:10px 16px;border-radius:999px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:9;max-width:90vw;text-align:center}
+#toast.on{opacity:1}
+footer{margin-top:22px;text-align:center;color:var(--mut);font-size:12px}
+button:focus-visible,input:focus-visible{outline:3px solid #fff;outline-offset:2px}
+@media(max-width:380px){.who{grid-template-columns:repeat(5,1fr)}}
+</style></head><body>
+<div class="wrap">
+<header><small>Pocket League</small><h1>Sticker Pack</h1><p>Every coach in every fit, all 24 of them. Happy Thanksgiving, boys.</p></header>
+<h2><b>1</b>Pick your guy</h2><div class="who" id="who"></div>
+<h2><b>2</b>Pick your colors</h2>
+<div class="cols"><div class="col"><label for="c1">Main<input type="color" id="c1"></label><div class="sw" id="s1"></div></div><div class="col"><label for="c2">Second<input type="color" id="c2"></label><div class="sw" id="s2"></div></div></div>
+<div class="bar"><span id="stat">Tap a sticker to save or send it.</span><button class="go" id="all">Save all 24</button></div>
+<div class="grid" id="grid"></div>
+<div class="how"><h3>Make it a sticker</h3><ol><li><b>Tap</b> a sticker and choose <b>Save Image</b> (or send it straight to Messages).</li><li>Open it in <b>Photos</b>, press and hold on your guy, and tap <b>Add Sticker</b>.</li><li>It now lives in your sticker drawer in iMessage. Peel and slap.</li></ol></div>
+<footer>Backgrounds are see-through. The checkerboard is just for show.</footer>
+</div><div id="toast" role="status"></div>
+<script>
+const _s2l = c => { c /= 255; return c <= 0.04045 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4); };
+const _l2s = c => { c = Math.min(1, Math.max(0, c)); return (c <= 0.0031308 ? c * 12.92 : 1.055 * Math.pow(c, 1 / 2.4) - 0.055) * 255; };
+function _lab(r, g, b){ r = _s2l(r); g = _s2l(g); b = _s2l(b); const l = Math.cbrt(0.4122214708 * r + 0.5363325363 * g + 0.0514459929 * b), m = Math.cbrt(0.2119034982 * r + 0.6806995451 * g + 0.1073969566 * b), s = Math.cbrt(0.0883024619 * r + 0.2817188376 * g + 0.6299787005 * b);
+  return [0.2104542553 * l + 0.7936177850 * m - 0.0040720468 * s, 1.9779984951 * l - 2.4285922050 * m + 0.4505937099 * s, 0.0259040371 * l + 0.7827717662 * m - 0.8086757660 * s]; }
+function _rgb(L, a, b){ let l = L + 0.3963377774 * a + 0.2158037573 * b, m = L - 0.1055613458 * a - 0.0638541728 * b, s = L - 0.0894841775 * a - 1.2914855480 * b; l = l * l * l; m = m * m * m; s = s * s * s;
+  return [_l2s(4.0767416621 * l - 3.3077115913 * m + 0.2309699292 * s), _l2s(-1.2684380046 * l + 2.6097574011 * m - 0.3413193965 * s), _l2s(-0.0041960863 * l - 0.7034186147 * m + 1.7076147010 * s)]; }
+const _sm = x => { x = Math.min(1, Math.max(0, x)); return x * x * (3 - 2 * x); };
+function _member(r, g, b, hue, tol, soft){ r /= 255; g /= 255; b /= 255; const mx = Math.max(r, g, b), mn = Math.min(r, g, b), d = mx - mn; if(d < 1e-6 || mx < 0.06) return 0;
+  let h = mx === r ? ((g - b) / d) % 6 : mx === g ? (b - r) / d + 2 : (r - g) / d + 4; h /= 6; if(h < 0) h += 1; const s = d / mx; let dh = Math.abs(h - hue); dh = Math.min(dh, 1 - dh);
+  return _sm(1 - (dh - tol) / soft) * _sm((s - 0.22) / 0.20) * _sm((mx - 0.06) / 0.08); }
+function _prepCell(img){
+  const c = document.createElement('canvas'); c.width = img.width; c.height = img.height; const g = c.getContext('2d'); g.drawImage(img, 0, 0); const px = g.getImageData(0, 0, c.width, c.height).data, n = px.length / 4;
+  const L = new Float32Array(n), C = new Float32Array(n), WM = new Float32Array(n), WC = new Float32Array(n), Lm = [], Cm = [], Lc = [], Cc = [];
+  for(let k = 0; k < n; k++){ const o = k * 4; if(px[o + 3] < 80) continue; const r = px[o], gg = px[o + 1], b = px[o + 2]; const wm = _member(r, gg, b, 0.8333, 0.075, 0.045), wc = _member(r, gg, b, 0.5, 0.06, 0.04) * (1 - wm); WM[k] = wm; WC[k] = wc; if(wm + wc < 0.01) continue; const lab = _lab(r, gg, b); L[k] = lab[0]; C[k] = Math.hypot(lab[1], lab[2]); if(wm > 0.5){ Lm.push(lab[0]); Cm.push(C[k]); } if(wc > 0.5){ Lc.push(lab[0]); Cc.push(C[k]); } }
+  const pct = (a, q) => { if(!a.length) return 0; a.sort((x, y) => x - y); return a[Math.floor(a.length * q)]; };
+  return {w:c.width, h:c.height, base:new Uint8ClampedArray(px), L, C, WM, WC, refM:[pct(Lm, .6), pct(Cm, .6)], refC:[pct(Lc, .6), pct(Cc, .6)]};
+}
+function _zone(t){ const c = [1, 3, 5].map(i => parseInt(t.slice(i, i + 2), 16)), lab = _lab(c[0], c[1], c[2]); return {L:lab[0], C:Math.hypot(lab[1], lab[2]), h:Math.atan2(lab[2], lab[1])}; }
+function _recolor(im, p, s){
+  const out = new Uint8ClampedArray(im.base), n = im.w * im.h;
+  const apply = (W, ref, t) => { const [Lr, Cr] = ref; if(!Lr) return; const up = Math.min(1.15, Math.max(.55, (1 - t.L) / Math.max(1e-3, 1 - Lr))), dn = Math.min(1.15, Math.max(.55, t.L / Math.max(1e-3, Lr))), ch = Math.cos(t.h), sh = Math.sin(t.h);
+    for(let k = 0; k < n; k++){ const w = W[k]; if(w < 0.004) continue; const d = im.L[k] - Lr; let nL = t.L + (d >= 0 ? d * up : d * dn); nL = Math.min(.985, Math.max(.02, nL)); let nC = t.C * Math.min(1.35, im.C[k] / Math.max(1e-3, Cr)); nC *= Math.min(1, Math.max(.4, 1 - (nL - .9) / .1 * .6));
+      const rgb = _rgb(nL, nC * ch, nC * sh), o = k * 4; out[o] = out[o] * (1 - w) + rgb[0] * w; out[o + 1] = out[o + 1] * (1 - w) + rgb[1] * w; out[o + 2] = out[o + 2] * (1 - w) + rgb[2] * w; } };
+  apply(im.WM, im.refM, _zone(p)); apply(im.WC, im.refC, _zone(s));
+  const c = document.createElement('canvas'); c.width = im.w; c.height = im.h; c.getContext('2d').putImageData(new ImageData(out, im.w, im.h), 0, 0); return c;
+}
+
+const NAMES={m01:'Chandler',m02:'Phill',m03:'Ahmed',m04:'Bryce',m05:'Iain',m06:'Branden',m07:'Zach',m08:'Nick',m09:'Chad',m10:'Miles',m11:'Kyle',m12:'Danny',m13:'AJ',m14:'Louie'};
+const FITS=[['s1','Whistle'],['s2','Sideline'],['s3','Hoodie'],['s4','Tracksuit'],['s5','Trainer'],['s6','Vintage'],['tunnel','Tunnel Vision'],['mainevent','Main Event'],['shogun','Sideline Shogun'],['neotokyo','Biker'],['franchise','The Franchise'],['grandline','Captain'],['prophet','Desert Prophet'],['mech','Mech'],['leather','Leather Night'],['mascot','Mascot'],['starknight','Star Knight'],['ladies','Ladies Night'],['birthday','Birthday Suit'],['astronaut','Astronaut'],['wildwest','Wild West'],['stagestar','Stage Star'],['fore','Fore!'],['medieval','Medieval Times']];
+const NEW=new Set(['leather','mascot','starknight','ladies','birthday','astronaut','wildwest','stagestar','fore','medieval']);
+const SW=['#B3122A','#E8552B','#F2C230','#2E9E4F','#12806E','#2FB7C4','#2450C8','#5B2DA8','#D94F9E','#7A4A26','#1b1b1f','#f2f2f2'];
+const $=id=>document.getElementById(id); let who='m06', p='#B3122A', s='#F2C230'; const prep={}, blobs={}; let gen=0;
+try{ const q=JSON.parse(localStorage.getItem('plstk')||'{}'); if(NAMES[q.who]) who=q.who; if(/^#[0-9a-f]{6}$/i.test(q.p||'')) p=q.p; if(/^#[0-9a-f]{6}$/i.test(q.s||'')) s=q.s; }catch(e){}
+const h=new URLSearchParams(location.search).get('who'); if(h){ const k=Object.keys(NAMES).find(k=>NAMES[k].toLowerCase()===h.toLowerCase()); if(k) who=k; }
+function toast(t){ const e=$('toast'); e.textContent=t; e.classList.add('on'); clearTimeout(toast.t); toast.t=setTimeout(()=>e.classList.remove('on'),2200); }
+function keep(){ try{ localStorage.setItem('plstk',JSON.stringify({who,p,s})); }catch(e){} }
+function load(m,k){ const id=m+'_'+k; if(prep[id]) return Promise.resolve(prep[id]); return new Promise((ok,no)=>{ const im=new Image(); im.onload=()=>ok(prep[id]=_prepCell(im)); im.onerror=no; im.src='s/'+id+'.png'; }); }
+// one sticker: recolor at 96 px, trim to the figure with a small margin, scale up 8x with hard pixels
+function sticker(pc){ const c=_recolor(pc,p,s), d=c.getContext('2d').getImageData(0,0,96,96).data; let x0=96,y0=96,x1=0,y1=0;
+  for(let y=0;y<96;y++) for(let x=0;x<96;x++) if(d[(y*96+x)*4+3]>0){ if(x<x0)x0=x; if(x>x1)x1=x; if(y<y0)y0=y; if(y>y1)y1=y; }
+  const w=x1-x0+1, hh=y1-y0+1, side=Math.max(w,hh)+6, K=8, o=document.createElement('canvas'); o.width=o.height=side*K; const g=o.getContext('2d'); g.imageSmoothingEnabled=false;
+  g.drawImage(c,x0,y0,w,hh,Math.round((side-w)/2)*K,Math.round((side-hh)/2)*K,w*K,hh*K); return o; }
+const toBlob=c=>new Promise(r=>c.toBlob(r,'image/png'));
+const fname=k=>'pocket-league-'+NAMES[who].toLowerCase()+'-'+k+'.png';
+async function paint(){ const my=++gen; keep(); $('grid').textContent=''; for(const k in blobs){ URL.revokeObjectURL(blobs[k].url); delete blobs[k]; }
+  for(const [k,name] of FITS){ const card=document.createElement('div'); card.className='st'; card.setAttribute('role','button'); card.tabIndex=0; card.setAttribute('aria-label','Save '+name+' sticker');
+    const im=document.createElement('img'); im.alt=NAMES[who]+' in '+name; const b=document.createElement('b'); b.textContent=name; card.append(im,b); if(NEW.has(k)){ const i=document.createElement('i'); i.textContent='Vol III'; card.appendChild(i); }
+    card.addEventListener('click',()=>share([k])); card.addEventListener('keydown',e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); share([k]); } }); $('grid').appendChild(card);
+    load(who,k).then(async pc=>{ if(my!==gen) return; const bl=await toBlob(sticker(pc)); if(my!==gen) return; blobs[k]={blob:bl,url:URL.createObjectURL(bl)}; im.src=blobs[k].url; }).catch(()=>{ b.textContent=name+' (missing)'; }); await new Promise(r=>setTimeout(r,0)); }
+  $('stat').textContent=NAMES[who]+': tap a sticker to save or send it.'; }
+async function share(keys){ const fs=keys.filter(k=>blobs[k]).map(k=>new File([blobs[k].blob],fname(k),{type:'image/png'})); if(!fs.length) return toast('Still drawing, one sec');
+  try{ if(navigator.canShare && navigator.canShare({files:fs})){ await navigator.share({files:fs}); return; } }catch(e){ if(e && e.name==='AbortError') return; }
+  if(fs.length===1){ const a=document.createElement('a'); a.href=blobs[keys[0]].url; a.download=fs[0].name; document.body.appendChild(a); a.click(); a.remove(); toast('Saved '+fs[0].name); }
+  else toast('Press and hold a sticker to save it'); }
+$('all').addEventListener('click',()=>share(FITS.map(f=>f[0])));
+for(const m in NAMES){ const b=document.createElement('button'); b.dataset.m=m; const sp=document.createElement('span'); const im=document.createElement('img'); im.src='s/'+m+'_s1.png'; im.alt=''; sp.appendChild(im); b.append(sp,document.createTextNode(NAMES[m])); b.addEventListener('click',()=>{ who=m; marks(); paint(); }); $('who').appendChild(b); }
+function swatches(id,get,set){ const box=$(id); for(const c of SW){ const b=document.createElement('button'); b.style.background=c; b.dataset.c=c; b.setAttribute('aria-label','Color '+c); b.addEventListener('click',()=>{ set(c); marks(); paint(); }); box.appendChild(b); } }
+swatches('s1',()=>p,c=>p=c); swatches('s2',()=>s,c=>s=c);
+let deb; $('c1').addEventListener('input',e=>{ p=e.target.value; marks(); clearTimeout(deb); deb=setTimeout(paint,250); }); $('c2').addEventListener('input',e=>{ s=e.target.value; marks(); clearTimeout(deb); deb=setTimeout(paint,250); });
+function marks(){ document.querySelectorAll('#who button').forEach(b=>{ b.classList.toggle('on',b.dataset.m===who); b.setAttribute('aria-pressed',b.dataset.m===who); }); $('c1').value=p; $('c2').value=s;
+  document.querySelectorAll('#s1 button').forEach(b=>b.classList.toggle('on',b.dataset.c.toLowerCase()===p.toLowerCase())); document.querySelectorAll('#s2 button').forEach(b=>b.classList.toggle('on',b.dataset.c.toLowerCase()===s.toLowerCase())); }
+marks(); paint();
+</script></body></html>
